@@ -14,7 +14,7 @@ If you are using OpenShift, it's easy to spin up a Keycloak server in the cloud 
 ## Installing the keycloak-schematic package
 At this point you should have a Keycloak server running on ```localhost:8080``` with at least one user defined.  Go to the root of your Angular CLI application and follow these steps:
 1. ```npm install -g @ssilvert/keycloak-schematic```
-2. ```ng generate keycloak --collection @ssilvert/keycloak-schematic --clientId=<myClientName>```
+2. ```ng generate keycloak --collection @ssilvert/keycloak-schematic --clientId=<clientName>```
 
 Where ```clientId``` is just the name of your application.
 
