@@ -1,4 +1,4 @@
-Welcome to the keycloak-schematic wiki!
+[[Get Started](https://github.com/ssilvert/keycloak-schematic/wiki/Getting-Started)]
 
 The keycloak-schematic adds [Keycloak](http://www.keycloak.org/) support to your Angular CLI application.
 
