@@ -5,7 +5,7 @@ To add Keycloak security to your Angular CLI application, you will need two thin
 
 ## Getting the Keycloak Server
 There are three methods to install/access the Keycloak Server
-* [Ordinary Download (requires java)](http://www.keycloak.org/downloads.html)
+* [Ordinary Download](http://www.keycloak.org/downloads.html) (requires java)
 * [Docker image](https://hub.docker.com/r/jboss/keycloak/)
 * Cloud-based/OpenShift
 
@@ -13,7 +13,7 @@ If you are using OpenShift, it's easy to spin up a Keycloak server in the cloud 
 
 ## Installing the keycloak-schematic package
 At this point you should have a Keycloak server running on ```localhost:8080``` with at least one user defined.  Go to the root of your Angular CLI application and follow these steps:
-1. ```npm install -g @ssilvert/keycloak-schematic```
+1. ```npm install @ssilvert/keycloak-schematic```
 2. ```ng generate keycloak --collection @ssilvert/keycloak-schematic --clientId=<clientName>```
 
 Where ```clientId``` is just the name of your application.
