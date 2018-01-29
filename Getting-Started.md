@@ -9,7 +9,7 @@ There are three methods to install/access the Keycloak Server
 * [Docker image](https://hub.docker.com/r/jboss/keycloak/)
 * Cloud-based/OpenShift
 
-If you are using OpenShift, it's easy to spin up a Keycloak server in the cloud and use it for development.  But for the rest of this documentation, we will assume you used one of the first two methods and you have an instance of Keycloak running locally on port 8080.  If you need help with installation, see the [Keycloak Getting Started Guide](http://www.keycloak.org/docs/latest/getting_started/index.html).
+If you are using OpenShift, it's easy to spin up a Keycloak server in the cloud and use it for development.  But for the rest of this documentation, we will assume you used one of the first two methods and you have an instance of Keycloak running locally on port 8080.  If you need help with server installation, see the [Keycloak Getting Started Guide](http://www.keycloak.org/docs/latest/getting_started/index.html).
 
 ## Installing the keycloak-schematic package
 At this point you should have a Keycloak server running on ```localhost:8080``` with at least one user defined.  Go to the root of your Angular CLI application and follow these steps:
