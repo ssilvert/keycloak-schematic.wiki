@@ -40,4 +40,4 @@ _in to the Keycloak server.  Keycloak knows if you are already logged in!)_
 
 Need to log out?  You just need to add a logout button to your page.  See [Login & Logout Buttons](https://github.com/ssilvert/keycloak-schematic/wiki/Login-&-Logout-Buttons) for instructions.
 
-If you go back to the Keycloak Admin Console, you will see that you are already logged in.  That's because Keycloak handles single signon automatically.  If you then log out of the Keycloak Admin Console, you will be logged out of your Angluar CLI application as well.
+If you go back to the Keycloak Admin Console, you won't need to log in.  That's because Keycloak handles single signon automatically.  If you then log out of the Keycloak Admin Console, you will be logged out of your Angluar CLI application as well.
