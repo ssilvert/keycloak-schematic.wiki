@@ -1,6 +1,4 @@
-![Angular logo](https://angular.io/assets/images/logos/angular/logo-nav@2x.png)
 ![Keycloak](http://www.keycloak.org/resources/images/keycloak_logo_480x108.png)
-
 
 [[Get Started](https://github.com/ssilvert/keycloak-schematic/wiki/Getting-Started)]
 
