@@ -28,6 +28,7 @@ Now you need to let the Keycloak Server know about your Angular CLI application.
 4. Click "Select file"
 5. Choose your ```client-import.json``` and click "Save"
 6. Log out of the Keycloak Admin Console
+> Warning: In production, it is very important to make sure the redirect URIs you have configured for the client are correct and as specific as possible.  The redirect URI from client-import.json is very permissive.
 
 ## Build and Run
 With your browser logged out of the Keycloak Server, build and run your application.
