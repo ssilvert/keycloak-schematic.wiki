@@ -18,11 +18,16 @@ logout(redirectUri?: string) : void
 account(): void
 authServerUrl(): string
 realm(): string
+client(): KeycloakClient
 ```
 ### Using the Keycloak javascript adapter directly
-The KeycloakService does not expose everything you might need for more advanced usage.  If you want to use the javascript adapter directly, add this to your code:
+The KeycloakService does not expose everything you might need for more advanced usage.  If you want to use the javascript adapter directly, you can call the ```client()``` method:
 ```typescript
-import * as Keycloak from './keycloak-service/keycloak';
-type KeycloakClient = Keycloak.KeycloakInstance;
+import { KeycloakService, KeycloakClient } from './keycloak-service/keycloak.service';
+...
+constructor(private kcSvc: KeycloakService) {
+   const kcClient:KeycloakClient = kcSvc.client();
+   this.isPowerUser = kcClient.hasRealmRole('PowerUser');
+}
 ```
 For details on using the Keycloak javascript adapter, see the ['Securing Apps' document](http://www.keycloak.org/docs/latest/securing_apps/index.html#_javascript_adapter) from Keycloak.
