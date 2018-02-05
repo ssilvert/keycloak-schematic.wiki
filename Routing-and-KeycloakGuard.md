@@ -1,7 +1,8 @@
 # Routing with the KeycloakGuard
 By default, keycloak-schematic will secure your entire application and force the user to log in before visiting any pages/routes.  But if you only wish to secure certain routes, you can do that too.  keycloak-schematic installs a KeycloakGuard that you can use for this purpose.
 
-### To get started, go to ```main.ts``` and change ```onLoad: 'login-required'``` to ```onLoad: 'check-sso'```
+### To get started, go to ```main.ts```
+Change ```onLoad: 'login-required'``` to ```onLoad: 'check-sso'```.
 ```typescript
 KeycloakService.init(configOptions, {onLoad: 'check-sso'})
 ```
